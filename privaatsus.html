@@ -16,44 +16,24 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://stardi.me/og-image.png">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-:root{--midnight:#0F172A;--slate:#1E293B;--cyan:#22D3EE;--emerald:#10B981;--ice:#E2E8F0;--pure:#F8FAFC;--text-muted:#94A3B8;--text-body:#475569;--text-dark:#1E293B}
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'IBM Plex Sans',sans-serif;background:var(--pure);color:var(--text-dark);line-height:1.8}
-.nav{padding:1.5rem 2rem;display:flex;align-items:center;justify-content:space-between;background:var(--midnight)}
-.nav-logo{display:flex;align-items:center;gap:.6rem;text-decoration:none}
-.nav-logo svg{width:28px;height:28px}
-.nav-logo span{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.1rem;color:#fff}
-.nav-logo .dot{color:var(--cyan)}
-.nav-back{font-size:.85rem;color:var(--cyan);text-decoration:none}
-.nav-back:hover{text-decoration:underline}
-.content{max-width:700px;margin:0 auto;padding:3rem 2rem 5rem}
-h1{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.8rem;color:var(--midnight);margin-bottom:.5rem;letter-spacing:-.02em}
-.updated{font-size:.85rem;color:var(--text-muted);margin-bottom:2.5rem}
-h2{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:1.15rem;color:var(--midnight);margin-top:2rem;margin-bottom:.6rem}
-p{font-size:.95rem;color:var(--text-body);margin-bottom:1rem;line-height:1.8}
-ul{margin:0 0 1rem 1.5rem}
-li{font-size:.95rem;color:var(--text-body);margin-bottom:.4rem;line-height:1.7}
-a{color:var(--cyan);text-decoration:none}
-a:hover{text-decoration:underline}
-footer{background:var(--midnight);color:var(--text-muted);text-align:center;padding:2rem;font-size:.78rem}
-footer a{color:var(--cyan)}
-.footer-brand{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1rem;color:var(--ice);margin-bottom:.3rem}
-</style>
+<meta name="theme-color" content="#0B0F0C">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css?v=20261220">
 </head>
 <body>
+<header class="site-head page-head">
+  <div class="wrap head-in">
+    <a href="https://stardi.me" class="brand" aria-label="stardi.me avaleht">
+      <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="8" stroke="#B8FF2C" stroke-width="1.6"/><path d="M10.5 21.5L21.5 10.5M21.5 10.5H13.5M21.5 10.5V18.5" stroke="#B8FF2C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="brand-word">stardi<i>.</i>me</span>
+    </a>
+    <a href="https://stardi.me" class="back-link">&larr; Tagasi avalehele</a>
+  </div>
+</header>
 
-<nav class="nav">
-  <a href="https://stardi.me" class="nav-logo">
-    <svg viewBox="0 0 32 32" fill="none"><rect x="2" y="2" width="28" height="28" rx="8" fill="url(#lg)" opacity=".15"/><path d="M10 22L22 10M22 10H14M22 10V18" stroke="url(#lg)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="lg" x1="6" y1="6" x2="26" y2="26"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#10B981"/></linearGradient></defs></svg>
-    <span>stardi<span class="dot">.</span>me</span>
-  </a>
-  <a href="https://stardi.me" class="nav-back">&larr; Tagasi avalehele</a>
-</nav>
-
-<div class="content">
-
+<main class="legal">
 <h1>Privaatsustingimused</h1>
 <p class="updated">Kehtiv alates: 11. m&auml;rts 2026</p>
 
@@ -114,12 +94,13 @@ footer a{color:var(--cyan)}
 
 <h2>10. Kontakt</h2>
 <p>stardi.me<br><a href="mailto:hello&#64;stardi.me">hello&#64;stardi.me</a></p>
+</main>
 
-</div>
-
-<footer>
-  <div class="footer-brand">stardi.me</div>
-  <p>&copy; 2026 stardi.me &middot; <a href="mailto:hello&#64;stardi.me">hello&#64;stardi.me</a></p>
+<footer class="legal-foot">
+  <div class="wrap foot-in">
+    <div class="footer-brand">stardi.me</div>
+    <p>&copy; 2026 stardi.me &middot; <a href="mailto:hello&#64;stardi.me">hello&#64;stardi.me</a></p>
+  </div>
 </footer>
 
 </body>
